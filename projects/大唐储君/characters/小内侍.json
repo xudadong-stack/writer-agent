@@ -1,0 +1,21 @@
+{
+  "name": "小内侍",
+  "description": "东宫通传内侍，负责通报消息。",
+  "appearance": "瘦小身影，看着不过七八岁，穿着洗得发白的旧袄，袖子挽到手肘，露出冻得通红的手。狐裘上沾满雪花。",
+  "background": "东宫扫雪内侍。",
+  "title": "东宫通传内侍",
+  "role": "东宫通传内侍",
+  "aliases": [],
+  "isMain": false,
+  "group": "donggong",
+  "firstAppearance": "章节中通报吴王李恪病重的消息。",
+  "traits": [
+    "勤恳"
+  ],
+  "relationships": [
+    {
+      "name": "李承乾",
+      "relation": "主仆"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+2026-06-10 15:55:08,811 - app.novelist_app - ERROR - Command _cmd_plan failed
+2026-06-10 15:55:45,034 - app.novelist_app - ERROR - Command _cmd_plan failed
+2026-06-10 15:56:46,667 - agent.core - ERROR - LLM API调用失败: Request timed out.
+2026-06-10 15:56:46,667 - agent.core - ERROR - LLM API调用失败: Request timed out.
+2026-06-10 15:56:46,669 - app.novelist_app - ERROR - Command _cmd_plan failed
+2026-06-10 15:56:57,101 - agent.core - ERROR - LLM API调用失败: Request timed out.
+2026-06-10 15:56:57,101 - agent.core - ERROR - LLM API调用失败: Request timed out.
+2026-06-10 15:56:57,101 - app.novelist_app - ERROR - Command _cmd_plan failed
+2026-06-10 16:19:33,848 - agent.core - ERROR - LLM API调用失败: Request timed out.
+2026-06-10 16:19:33,848 - agent.core - ERROR - LLM API调用失败: Request timed out.
+2026-06-10 16:19:33,851 - app.novelist_app - ERROR - 风格导入失败
+2026-06-10 16:33:51,748 - app.novelist_app - ERROR - 风格导入失败
+2026-06-10 16:37:09,731 - app.novelist_app - ERROR - Command _cmd_plan failed
+2026-06-10 16:37:10,597 - app.novelist_app - ERROR - Command _cmd_plan failed
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Users\admin\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectTimeout: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\openai\_base_client.py", line 1005, in request
+    response = self._client.send(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+  File "C:\Users\admin\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectTimeout: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\writer-agent\app\novelist_app.py", line 874, in task
+    getattr(self, method_name)()
+  File "G:\writer-agent\app\novelist_app.py", line 946, in _cmd_plan
+    plan = self.session.plan_volume()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\writer-agent\agent\orchestrator.py", line 55, in plan_volume
+    plan = self.planner.generate_volume_plan(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\writer-agent\agent\roles\planner.py", line 15, in generate_volume_plan
+    response = self.llm.call(
+               ^^^^^^^^^^^^^^
+  File "G:\writer-agent\agent\core.py", line 49, in call
+    response = self.client.chat.completions.create(**kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\openai\_utils\_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1204, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\openai\_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\hermes\hermes-agent\venv\Lib\site-packages\openai\_base_client.py", line 1023, in request
+    raise APITimeoutError(request=request) from err
+openai.APITimeoutError: Request timed out.
+2026-06-10 16:37:17,230 - app.novelist_app - ERROR - Command _cmd_plan failed
+2026-06-10 17:05:43,340 - app.novelist_app - ERROR - 章节导入保存失败
+2026-06-10 17:23:12,368 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-10 17:23:57,738 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-10 17:28:04,292 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-10 17:33:21,586 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-10 17:34:35,701 - app.novelist_app - ERROR - Command _cmd_read failed

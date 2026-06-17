@@ -1,0 +1,53 @@
+{
+  "novel_name": "大唐储君",
+  "target_chapters": 999,
+  "target_volumes": 10,
+  "protagonist": {
+    "name": "李承乾",
+    "initial_age": 11,
+    "design": "穿越者记忆碎片融入——但这不是外挂。他拥有唐人思维与现代视角的双重参考系，两种逻辑在脑中共存碰撞，没有标准答案，需要自己判断。",
+    "personality": "阳光开朗，洞察一切阴谋阳谋但初心不改"
+  },
+  "five_questions": [
+    "土地归谁",
+    "权力归谁",
+    "财富归谁",
+    "人是什么",
+    "制度如何自我更新"
+  ],
+  "seven_lines": [
+    {"name": "内政", "description": "水利、户籍、官吏选拔、中央与地方关系"},
+    {"name": "门阀", "description": "关陇集团、山东士族、南方大族的博弈与改造"},
+    {"name": "外敌", "description": "突厥、吐谷浑、高句丽——战争与羁縻"},
+    {"name": "航海", "description": "开拓海路、南下西洋、海洋贸易"},
+    {"name": "白银", "description": "货币改革、白银流入、金融体系建立"},
+    {"name": "技术", "description": "能源、冶金、医疗、精密加工、化工——工业体系五大支柱"},
+    {"name": "家族", "description": "李氏内部、承乾与弟妹、父子关系、皇室与宗室"}
+  ],
+  "ten_volumes": [
+    {"seq": 1, "name": "含章", "chapter_range": "11-12", "core": "奠基——建立体系雏形"},
+    {"seq": 2, "name": "破土", "chapter_range": "13-15", "core": "突破——冲破旧制藩篱"},
+    {"seq": 3, "name": "展锋", "chapter_range": "16-18", "core": "锋芒——初见改革成效"},
+    {"seq": 4, "name": "铸鼎", "chapter_range": "19-22", "core": "铸基——制度框架成形"},
+    {"seq": 5, "name": "裂帛", "chapter_range": "23-25", "core": "裂变——决定性冲突（岛国灭国）"},
+    {"seq": 6, "name": "承天", "chapter_range": "26-30", "core": "承势——改革进入深水区"},
+    {"seq": 7, "name": "拓疆", "chapter_range": "31-40", "core": "拓土——疆域与制度向外延伸"},
+    {"seq": 8, "name": "鼎新", "chapter_range": "41-45", "core": "革新——制度自我更新"},
+    {"seq": 9, "name": "日升", "chapter_range": "46-55", "core": "日升——新形态的成熟"},
+    {"seq": 10, "name": "传承", "chapter_range": "56+", "core": "薪火——制度能自我修复的那一天"}
+  ],
+  "character_dynamics": {
+    "li_shimin_role": "主动做背锅侠，承担改革骂名，为儿子的实验提供政治保护伞",
+    "li_tai_role": "放下皇位竞争，成为技术支柱",
+    "antagonist_principle": "所有角色各有信仰和利益，没有脸谱化反派。门阀、突厥、魏征都是合理的博弈方",
+    "only_antagonist": "岛国（卷五灭国，卷八后不再提，只是燃料）"
+  },
+  "ending_philosophy": "制度能自我更新、自我修复的那一天，才是真正的成功。目标不是改变个人命运，是在唐朝土壤上实验超越记忆中一切制度的更好社会形态——参考历史经验但超越其局限。",
+  "creation_principles": [
+    "所有人各有信仰和利益，没有脸谱化反派（除了岛国）",
+    "门阀、突厥、魏征都是合理的博弈方",
+    "李世民主动做背锅侠，承担改革骂名",
+    "李泰放下皇位竞争成为技术支柱",
+    "目标超越皇权——为了历史和后人"
+  ]
+}

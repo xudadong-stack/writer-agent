@@ -1,0 +1,17 @@
+{
+  "core_images": {
+    "雪": {
+      "initial_meaning": "记忆的寒冷与封存",
+      "evolution_notes": "可向‘净化’或‘埋葬’两个方向演化"
+    },
+    "长安坊门": {
+      "initial_meaning": "秩序与束缚",
+      "evolution_notes": "可转为‘庇护’或‘牢笼’"
+    },
+    "胡商驼铃": {
+      "initial_meaning": "远方与召唤",
+      "evolution_notes": "象征不可及的渴望"
+    }
+  },
+  "avoid_repetition": "同一意象在连续三章内避免以同一含义出现"
+}

@@ -1,0 +1,12 @@
+{
+  "primary_themes": [
+    "个人命运与时代洪流",
+    "权力与人性的博弈",
+    "记忆与遗忘",
+    "家园与漂泊"
+  ],
+  "requirements": {
+    "per_chapter": "每章需明确回应至少一个核心主题",
+    "tracking": true
+  }
+}

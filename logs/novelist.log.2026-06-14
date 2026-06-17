@@ -1,0 +1,244 @@
+2026-06-14 15:23:19,261 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-14 15:23:19,261 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-14 15:23:19,262 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-14 15:23:19,262 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-14 15:23:19,262 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-14 15:23:19,262 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-14 16:12:28,734 - agent.orchestrator - INFO - ===== 开始创作第7章：抽丝 =====
+2026-06-14 16:12:28,734 - agent.orchestrator - INFO - ===== 开始创作第7章：抽丝 =====
+2026-06-14 16:12:28,795 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-14 16:12:28,795 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-14 16:12:28,796 - agent.roles.storyboard - INFO - 分镜师开始工作...
+2026-06-14 16:12:28,796 - agent.roles.storyboard - INFO - 分镜师开始工作...
+2026-06-14 16:12:28,797 - agent.core - INFO - 正在请求AI... (角色: storyboard, 任务: storyboard_generate)
+2026-06-14 16:12:28,797 - agent.core - INFO - 正在请求AI... (角色: storyboard, 任务: storyboard_generate)
+2026-06-14 16:12:29,626 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:12:54,868 - agent.core - INFO - AI响应完成 (耗时26.1s, tokens: 4321, 任务: storyboard_generate)
+2026-06-14 16:12:54,868 - agent.core - INFO - AI响应完成 (耗时26.1s, tokens: 4321, 任务: storyboard_generate)
+2026-06-14 16:12:54,868 - agent.core - DEBUG - Token消耗: 4321 (任务: storyboard_generate)
+2026-06-14 16:12:54,868 - agent.core - DEBUG - Token消耗: 4321 (任务: storyboard_generate)
+2026-06-14 16:12:54,869 - agent.roles.storyboard - INFO - 分镜脚本生成完成
+2026-06-14 16:12:54,869 - agent.roles.storyboard - INFO - 分镜脚本生成完成
+2026-06-14 16:12:54,871 - agent.orchestrator - INFO - 正在显示分镜脚本...
+2026-06-14 16:12:54,871 - agent.orchestrator - INFO - 正在显示分镜脚本...
+2026-06-14 16:13:43,091 - agent.orchestrator - INFO - 用户选择: 确认并继续
+2026-06-14 16:13:43,091 - agent.orchestrator - INFO - 用户选择: 确认并继续
+2026-06-14 16:13:43,091 - agent.orchestrator - INFO - 撰写正文中...
+2026-06-14 16:13:43,091 - agent.orchestrator - INFO - 撰写正文中...
+2026-06-14 16:13:43,095 - agent.roles.writer - INFO - 执笔者开始撰写正文...
+2026-06-14 16:13:43,095 - agent.roles.writer - INFO - 执笔者开始撰写正文...
+2026-06-14 16:13:43,115 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_write)
+2026-06-14 16:13:43,115 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_write)
+2026-06-14 16:13:43,235 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:14:00,695 - agent.core - INFO - AI响应完成 (耗时17.6s, tokens: 7406, 任务: chapter_write)
+2026-06-14 16:14:00,695 - agent.core - INFO - AI响应完成 (耗时17.6s, tokens: 7406, 任务: chapter_write)
+2026-06-14 16:14:00,695 - agent.core - DEBUG - Token消耗: 7406 (任务: chapter_write)
+2026-06-14 16:14:00,695 - agent.core - DEBUG - Token消耗: 7406 (任务: chapter_write)
+2026-06-14 16:14:00,695 - agent.roles.writer - INFO - 正文撰写完成
+2026-06-14 16:14:00,695 - agent.roles.writer - INFO - 正文撰写完成
+2026-06-14 16:14:00,697 - agent.orchestrator - INFO - 正在显示初稿...
+2026-06-14 16:14:00,697 - agent.orchestrator - INFO - 正在显示初稿...
+2026-06-14 16:14:08,857 - agent.orchestrator - INFO - 用户选择: 继续质检
+2026-06-14 16:14:08,857 - agent.orchestrator - INFO - 用户选择: 继续质检
+2026-06-14 16:14:08,857 - agent.orchestrator - INFO - 质量检查中...
+2026-06-14 16:14:08,857 - agent.orchestrator - INFO - 质量检查中...
+2026-06-14 16:14:08,863 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-14 16:14:08,863 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-14 16:14:08,865 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-14 16:14:08,865 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-14 16:14:09,016 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:14:29,837 - agent.core - INFO - AI响应完成 (耗时21.0s, tokens: 4671, 任务: quality_check)
+2026-06-14 16:14:29,837 - agent.core - INFO - AI响应完成 (耗时21.0s, tokens: 4671, 任务: quality_check)
+2026-06-14 16:14:29,838 - agent.core - DEBUG - Token消耗: 4671 (任务: quality_check)
+2026-06-14 16:14:29,838 - agent.core - DEBUG - Token消耗: 4671 (任务: quality_check)
+2026-06-14 16:14:29,838 - agent.roles.inspector - INFO - 质检完成
+2026-06-14 16:14:29,838 - agent.roles.inspector - INFO - 质检完成
+2026-06-14 16:14:29,839 - agent.orchestrator - INFO - 正在显示质检报告...
+2026-06-14 16:14:29,839 - agent.orchestrator - INFO - 正在显示质检报告...
+2026-06-14 16:15:16,342 - agent.orchestrator - INFO - 用户选择: 自动修改（整章）
+2026-06-14 16:15:16,342 - agent.orchestrator - INFO - 用户选择: 自动修改（整章）
+2026-06-14 16:15:16,342 - agent.roles.writer - INFO - 执笔者开始修改正文...
+2026-06-14 16:15:16,342 - agent.roles.writer - INFO - 执笔者开始修改正文...
+2026-06-14 16:15:16,345 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_revise)
+2026-06-14 16:15:16,345 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_revise)
+2026-06-14 16:15:16,482 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:15:29,479 - agent.core - INFO - AI响应完成 (耗时13.1s, tokens: 5126, 任务: chapter_revise)
+2026-06-14 16:15:29,479 - agent.core - INFO - AI响应完成 (耗时13.1s, tokens: 5126, 任务: chapter_revise)
+2026-06-14 16:15:29,479 - agent.core - DEBUG - Token消耗: 5126 (任务: chapter_revise)
+2026-06-14 16:15:29,479 - agent.core - DEBUG - Token消耗: 5126 (任务: chapter_revise)
+2026-06-14 16:15:29,479 - agent.roles.writer - INFO - 正文修改完成
+2026-06-14 16:15:29,479 - agent.roles.writer - INFO - 正文修改完成
+2026-06-14 16:15:29,482 - agent.orchestrator - INFO - 质量检查中...
+2026-06-14 16:15:29,482 - agent.orchestrator - INFO - 质量检查中...
+2026-06-14 16:15:29,485 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-14 16:15:29,485 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-14 16:15:29,487 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-14 16:15:29,487 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-14 16:15:29,601 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:15:45,884 - agent.core - INFO - AI响应完成 (耗时16.4s, tokens: 4628, 任务: quality_check)
+2026-06-14 16:15:45,884 - agent.core - INFO - AI响应完成 (耗时16.4s, tokens: 4628, 任务: quality_check)
+2026-06-14 16:15:45,884 - agent.core - DEBUG - Token消耗: 4628 (任务: quality_check)
+2026-06-14 16:15:45,884 - agent.core - DEBUG - Token消耗: 4628 (任务: quality_check)
+2026-06-14 16:15:45,884 - agent.roles.inspector - INFO - 质检完成
+2026-06-14 16:15:45,884 - agent.roles.inspector - INFO - 质检完成
+2026-06-14 16:15:45,886 - agent.orchestrator - INFO - 正在显示质检报告...
+2026-06-14 16:15:45,886 - agent.orchestrator - INFO - 正在显示质检报告...
+2026-06-14 16:15:54,324 - agent.orchestrator - INFO - 用户选择: 自动修改（整章）
+2026-06-14 16:15:54,324 - agent.orchestrator - INFO - 用户选择: 自动修改（整章）
+2026-06-14 16:15:54,324 - agent.roles.writer - INFO - 执笔者开始修改正文...
+2026-06-14 16:15:54,324 - agent.roles.writer - INFO - 执笔者开始修改正文...
+2026-06-14 16:15:54,327 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_revise)
+2026-06-14 16:15:54,327 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_revise)
+2026-06-14 16:15:54,482 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:16:05,830 - agent.core - INFO - AI响应完成 (耗时11.5s, tokens: 5099, 任务: chapter_revise)
+2026-06-14 16:16:05,830 - agent.core - INFO - AI响应完成 (耗时11.5s, tokens: 5099, 任务: chapter_revise)
+2026-06-14 16:16:05,831 - agent.core - DEBUG - Token消耗: 5099 (任务: chapter_revise)
+2026-06-14 16:16:05,831 - agent.core - DEBUG - Token消耗: 5099 (任务: chapter_revise)
+2026-06-14 16:16:05,831 - agent.roles.writer - INFO - 正文修改完成
+2026-06-14 16:16:05,831 - agent.roles.writer - INFO - 正文修改完成
+2026-06-14 16:16:05,833 - agent.orchestrator - INFO - 质量检查中...
+2026-06-14 16:16:05,833 - agent.orchestrator - INFO - 质量检查中...
+2026-06-14 16:16:05,836 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-14 16:16:05,836 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-14 16:16:05,839 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-14 16:16:05,839 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-14 16:16:05,927 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:16:25,122 - agent.core - INFO - AI响应完成 (耗时19.3s, tokens: 4714, 任务: quality_check)
+2026-06-14 16:16:25,122 - agent.core - INFO - AI响应完成 (耗时19.3s, tokens: 4714, 任务: quality_check)
+2026-06-14 16:16:25,122 - agent.core - DEBUG - Token消耗: 4714 (任务: quality_check)
+2026-06-14 16:16:25,122 - agent.core - DEBUG - Token消耗: 4714 (任务: quality_check)
+2026-06-14 16:16:25,122 - agent.roles.inspector - INFO - 质检完成
+2026-06-14 16:16:25,122 - agent.roles.inspector - INFO - 质检完成
+2026-06-14 16:16:25,126 - agent.orchestrator - INFO - 正在显示质检报告...
+2026-06-14 16:16:25,126 - agent.orchestrator - INFO - 正在显示质检报告...
+2026-06-14 16:16:31,526 - agent.orchestrator - INFO - 用户选择: 自动修改（整章）
+2026-06-14 16:16:31,526 - agent.orchestrator - INFO - 用户选择: 自动修改（整章）
+2026-06-14 16:16:31,527 - agent.roles.writer - INFO - 执笔者开始修改正文...
+2026-06-14 16:16:31,527 - agent.roles.writer - INFO - 执笔者开始修改正文...
+2026-06-14 16:16:31,529 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_revise)
+2026-06-14 16:16:31,529 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_revise)
+2026-06-14 16:16:31,680 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:16:43,656 - agent.core - INFO - AI响应完成 (耗时12.1s, tokens: 5197, 任务: chapter_revise)
+2026-06-14 16:16:43,656 - agent.core - INFO - AI响应完成 (耗时12.1s, tokens: 5197, 任务: chapter_revise)
+2026-06-14 16:16:43,656 - agent.core - DEBUG - Token消耗: 5197 (任务: chapter_revise)
+2026-06-14 16:16:43,656 - agent.core - DEBUG - Token消耗: 5197 (任务: chapter_revise)
+2026-06-14 16:16:43,656 - agent.roles.writer - INFO - 正文修改完成
+2026-06-14 16:16:43,656 - agent.roles.writer - INFO - 正文修改完成
+2026-06-14 16:16:43,658 - agent.orchestrator - WARNING - 多次修改仍未完全合格，请人工介入
+2026-06-14 16:16:43,658 - agent.orchestrator - WARNING - 多次修改仍未完全合格，请人工介入
+2026-06-14 16:16:43,660 - agent.roles.summarizer - INFO - 编辑开始生成章节梗概...
+2026-06-14 16:16:43,660 - agent.roles.summarizer - INFO - 编辑开始生成章节梗概...
+2026-06-14 16:16:43,665 - agent.core - INFO - 正在请求AI... (角色: summarizer, 任务: chapter_summary)
+2026-06-14 16:16:43,665 - agent.core - INFO - 正在请求AI... (角色: summarizer, 任务: chapter_summary)
+2026-06-14 16:16:43,794 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:16:46,652 - agent.core - INFO - AI响应完成 (耗时3.0s, tokens: 1934, 任务: chapter_summary)
+2026-06-14 16:16:46,652 - agent.core - INFO - AI响应完成 (耗时3.0s, tokens: 1934, 任务: chapter_summary)
+2026-06-14 16:16:46,652 - agent.core - DEBUG - Token消耗: 1934 (任务: chapter_summary)
+2026-06-14 16:16:46,652 - agent.core - DEBUG - Token消耗: 1934 (任务: chapter_summary)
+2026-06-14 16:16:46,652 - agent.roles.summarizer - INFO - 章节梗概生成完成
+2026-06-14 16:16:46,652 - agent.roles.summarizer - INFO - 章节梗概生成完成
+2026-06-14 16:16:46,656 - agent.memory - INFO - 梗概已保存: 第7章
+2026-06-14 16:16:46,656 - agent.memory - INFO - 梗概已保存: 第7章
+2026-06-14 16:16:46,661 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-14 16:16:46,661 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-14 16:16:46,665 - agent.core - INFO - 正在请求AI... (角色: character_analyzer, 任务: extract_characters)
+2026-06-14 16:16:46,665 - agent.core - INFO - 正在请求AI... (角色: character_analyzer, 任务: extract_characters)
+2026-06-14 16:16:46,743 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:16:58,517 - agent.core - INFO - AI响应完成 (耗时11.9s, tokens: 4359, 任务: extract_characters)
+2026-06-14 16:16:58,517 - agent.core - INFO - AI响应完成 (耗时11.9s, tokens: 4359, 任务: extract_characters)
+2026-06-14 16:16:58,518 - agent.core - DEBUG - Token消耗: 4359 (任务: extract_characters)
+2026-06-14 16:16:58,518 - agent.core - DEBUG - Token消耗: 4359 (任务: extract_characters)
+2026-06-14 16:16:58,538 - agent.orchestrator - INFO - 角色特征已更新: 冯德才, 周公公, 小内侍, 李承乾, 赵节, 长乐公主
+2026-06-14 16:16:58,538 - agent.orchestrator - INFO - 角色特征已更新: 冯德才, 周公公, 小内侍, 李承乾, 赵节, 长乐公主
+2026-06-14 16:16:58,538 - agent.orchestrator - INFO - 第7章已保存
+2026-06-14 16:16:58,538 - agent.orchestrator - INFO - 第7章已保存
+2026-06-14 16:38:24,916 - agent.orchestrator - INFO - ===== 开始创作第8章：炉火 =====
+2026-06-14 16:38:24,916 - agent.orchestrator - INFO - ===== 开始创作第8章：炉火 =====
+2026-06-14 16:38:24,926 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-14 16:38:24,926 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-14 16:38:24,934 - agent.roles.storyboard - INFO - 分镜师开始工作...
+2026-06-14 16:38:24,934 - agent.roles.storyboard - INFO - 分镜师开始工作...
+2026-06-14 16:38:24,936 - agent.core - INFO - 正在请求AI... (角色: storyboard, 任务: storyboard_generate)
+2026-06-14 16:38:24,936 - agent.core - INFO - 正在请求AI... (角色: storyboard, 任务: storyboard_generate)
+2026-06-14 16:38:25,075 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:38:53,704 - agent.core - INFO - AI响应完成 (耗时28.8s, tokens: 4596, 任务: storyboard_generate)
+2026-06-14 16:38:53,704 - agent.core - INFO - AI响应完成 (耗时28.8s, tokens: 4596, 任务: storyboard_generate)
+2026-06-14 16:38:53,704 - agent.core - DEBUG - Token消耗: 4596 (任务: storyboard_generate)
+2026-06-14 16:38:53,704 - agent.core - DEBUG - Token消耗: 4596 (任务: storyboard_generate)
+2026-06-14 16:38:53,704 - agent.roles.storyboard - INFO - 分镜脚本生成完成
+2026-06-14 16:38:53,704 - agent.roles.storyboard - INFO - 分镜脚本生成完成
+2026-06-14 16:38:53,708 - agent.orchestrator - INFO - 正在显示分镜脚本...
+2026-06-14 16:38:53,708 - agent.orchestrator - INFO - 正在显示分镜脚本...
+2026-06-14 16:39:14,244 - agent.orchestrator - INFO - 用户选择: 确认并继续
+2026-06-14 16:39:14,244 - agent.orchestrator - INFO - 用户选择: 确认并继续
+2026-06-14 16:39:14,245 - agent.orchestrator - INFO - 撰写正文中...
+2026-06-14 16:39:14,245 - agent.orchestrator - INFO - 撰写正文中...
+2026-06-14 16:39:14,249 - agent.roles.writer - INFO - 执笔者开始撰写正文...
+2026-06-14 16:39:14,249 - agent.roles.writer - INFO - 执笔者开始撰写正文...
+2026-06-14 16:39:14,250 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_write)
+2026-06-14 16:39:14,250 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_write)
+2026-06-14 16:39:14,451 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:39:34,693 - agent.core - INFO - AI响应完成 (耗时20.4s, tokens: 8375, 任务: chapter_write)
+2026-06-14 16:39:34,693 - agent.core - INFO - AI响应完成 (耗时20.4s, tokens: 8375, 任务: chapter_write)
+2026-06-14 16:39:34,693 - agent.core - DEBUG - Token消耗: 8375 (任务: chapter_write)
+2026-06-14 16:39:34,693 - agent.core - DEBUG - Token消耗: 8375 (任务: chapter_write)
+2026-06-14 16:39:34,693 - agent.roles.writer - INFO - 正文撰写完成
+2026-06-14 16:39:34,693 - agent.roles.writer - INFO - 正文撰写完成
+2026-06-14 16:39:34,696 - agent.orchestrator - INFO - 正在显示初稿...
+2026-06-14 16:39:34,696 - agent.orchestrator - INFO - 正在显示初稿...
+2026-06-14 16:40:11,325 - agent.orchestrator - INFO - 用户选择: 继续质检
+2026-06-14 16:40:11,325 - agent.orchestrator - INFO - 用户选择: 继续质检
+2026-06-14 16:40:11,326 - agent.orchestrator - INFO - 质量检查中...
+2026-06-14 16:40:11,326 - agent.orchestrator - INFO - 质量检查中...
+2026-06-14 16:40:11,327 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-14 16:40:11,327 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-14 16:40:11,335 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-14 16:40:11,335 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-14 16:40:11,484 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:40:23,459 - agent.core - INFO - AI响应完成 (耗时12.1s, tokens: 4543, 任务: quality_check)
+2026-06-14 16:40:23,459 - agent.core - INFO - AI响应完成 (耗时12.1s, tokens: 4543, 任务: quality_check)
+2026-06-14 16:40:23,459 - agent.core - DEBUG - Token消耗: 4543 (任务: quality_check)
+2026-06-14 16:40:23,459 - agent.core - DEBUG - Token消耗: 4543 (任务: quality_check)
+2026-06-14 16:40:23,459 - agent.roles.inspector - INFO - 质检完成
+2026-06-14 16:40:23,459 - agent.roles.inspector - INFO - 质检完成
+2026-06-14 16:40:23,461 - agent.orchestrator - INFO - 正在显示质检报告...
+2026-06-14 16:40:23,461 - agent.orchestrator - INFO - 正在显示质检报告...
+2026-06-14 16:40:23,462 - agent.orchestrator - INFO - 质检通过
+2026-06-14 16:40:23,462 - agent.orchestrator - INFO - 质检通过
+2026-06-14 16:40:23,463 - agent.roles.summarizer - INFO - 编辑开始生成章节梗概...
+2026-06-14 16:40:23,463 - agent.roles.summarizer - INFO - 编辑开始生成章节梗概...
+2026-06-14 16:40:23,466 - agent.core - INFO - 正在请求AI... (角色: summarizer, 任务: chapter_summary)
+2026-06-14 16:40:23,466 - agent.core - INFO - 正在请求AI... (角色: summarizer, 任务: chapter_summary)
+2026-06-14 16:40:23,574 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:40:26,776 - agent.core - INFO - AI响应完成 (耗时3.3s, tokens: 2035, 任务: chapter_summary)
+2026-06-14 16:40:26,776 - agent.core - INFO - AI响应完成 (耗时3.3s, tokens: 2035, 任务: chapter_summary)
+2026-06-14 16:40:26,776 - agent.core - DEBUG - Token消耗: 2035 (任务: chapter_summary)
+2026-06-14 16:40:26,776 - agent.core - DEBUG - Token消耗: 2035 (任务: chapter_summary)
+2026-06-14 16:40:26,776 - agent.roles.summarizer - INFO - 章节梗概生成完成
+2026-06-14 16:40:26,776 - agent.roles.summarizer - INFO - 章节梗概生成完成
+2026-06-14 16:40:26,779 - agent.memory - INFO - 梗概已保存: 第8章
+2026-06-14 16:40:26,779 - agent.memory - INFO - 梗概已保存: 第8章
+2026-06-14 16:40:26,785 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-14 16:40:26,785 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-14 16:40:26,788 - agent.core - INFO - 正在请求AI... (角色: character_analyzer, 任务: extract_characters)
+2026-06-14 16:40:26,788 - agent.core - INFO - 正在请求AI... (角色: character_analyzer, 任务: extract_characters)
+2026-06-14 16:40:26,884 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:40:37,411 - agent.core - INFO - AI响应完成 (耗时10.6s, tokens: 4796, 任务: extract_characters)
+2026-06-14 16:40:37,411 - agent.core - INFO - AI响应完成 (耗时10.6s, tokens: 4796, 任务: extract_characters)
+2026-06-14 16:40:37,411 - agent.core - DEBUG - Token消耗: 4796 (任务: extract_characters)
+2026-06-14 16:40:37,411 - agent.core - DEBUG - Token消耗: 4796 (任务: extract_characters)
+2026-06-14 16:40:37,418 - agent.orchestrator - INFO - 角色特征已更新: 冯德才, 曹四, 李承乾, 赵节, 长乐公主, 长孙皇后
+2026-06-14 16:40:37,418 - agent.orchestrator - INFO - 角色特征已更新: 冯德才, 曹四, 李承乾, 赵节, 长乐公主, 长孙皇后
+2026-06-14 16:40:37,418 - agent.orchestrator - INFO - 第8章已保存
+2026-06-14 16:40:37,418 - agent.orchestrator - INFO - 第8章已保存
+2026-06-14 16:40:58,484 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-14 16:40:58,484 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-14 16:40:58,485 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-14 16:40:58,485 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-14 16:40:58,776 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-14 16:41:14,602 - agent.core - INFO - AI响应完成 (耗时16.1s, tokens: 3702, 任务: quality_check)
+2026-06-14 16:41:14,602 - agent.core - INFO - AI响应完成 (耗时16.1s, tokens: 3702, 任务: quality_check)
+2026-06-14 16:41:14,603 - agent.core - DEBUG - Token消耗: 3702 (任务: quality_check)
+2026-06-14 16:41:14,603 - agent.core - DEBUG - Token消耗: 3702 (任务: quality_check)
+2026-06-14 16:41:14,603 - agent.roles.inspector - INFO - 质检完成
+2026-06-14 16:41:14,603 - agent.roles.inspector - INFO - 质检完成

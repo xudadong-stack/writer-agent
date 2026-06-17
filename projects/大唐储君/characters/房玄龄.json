@@ -1,0 +1,33 @@
+{
+  "name": "房玄龄",
+  "description": "尚书左仆射，朝堂重臣，太子的老师。沉稳洞察，在太子处置贪墨后暗中观察。",
+  "appearance": "宽厚身影。",
+  "background": "尚书左仆射，朝堂重臣，太子的老师。",
+  "title": "尚书左仆射",
+  "role": "朝堂重臣，太子的老师",
+  "aliases": [
+    "房师"
+  ],
+  "isMain": false,
+  "group": "court",
+  "firstAppearance": "章节末尾作为观察者出现，目送太子冒雪前往吴王府。",
+  "traits": [
+    "沉稳",
+    "洞察",
+    "精准"
+  ],
+  "relationships": [
+    {
+      "name": "李世民",
+      "relation": "君臣"
+    },
+    {
+      "name": "李承乾",
+      "relation": "师生"
+    },
+    {
+      "name": "孔颖达",
+      "relation": "同僚"
+    }
+  ]
+}

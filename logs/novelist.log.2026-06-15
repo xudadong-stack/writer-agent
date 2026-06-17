@@ -1,0 +1,109 @@
+2026-06-15 09:52:58,438 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 09:52:58,438 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 09:52:58,441 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 09:52:58,441 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 09:52:58,441 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 09:52:58,441 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 09:56:14,032 - agent.orchestrator - INFO - 开始规划接下来 5 章...
+2026-06-15 09:56:14,032 - agent.orchestrator - INFO - 开始规划接下来 5 章...
+2026-06-15 09:56:14,034 - agent.roles.planner - INFO - 规划师开始生成章节规划...
+2026-06-15 09:56:14,034 - agent.roles.planner - INFO - 规划师开始生成章节规划...
+2026-06-15 09:56:14,038 - agent.core - INFO - 正在请求AI... (角色: planner, 任务: volume_plan)
+2026-06-15 09:56:14,038 - agent.core - INFO - 正在请求AI... (角色: planner, 任务: volume_plan)
+2026-06-15 09:56:14,671 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 09:56:32,472 - agent.core - INFO - AI响应完成 (耗时18.4s, tokens: 4401, 任务: volume_plan)
+2026-06-15 09:56:32,472 - agent.core - INFO - AI响应完成 (耗时18.4s, tokens: 4401, 任务: volume_plan)
+2026-06-15 09:56:32,472 - agent.core - DEBUG - Token消耗: 4401 (任务: volume_plan)
+2026-06-15 09:56:32,472 - agent.core - DEBUG - Token消耗: 4401 (任务: volume_plan)
+2026-06-15 09:56:32,472 - agent.roles.planner - INFO - 章节规划生成完成
+2026-06-15 09:56:32,472 - agent.roles.planner - INFO - 章节规划生成完成
+2026-06-15 09:56:32,475 - agent.orchestrator - INFO - 规划生成完毕，共 5 章
+2026-06-15 09:56:32,475 - agent.orchestrator - INFO - 规划生成完毕，共 5 章
+2026-06-15 09:57:31,403 - agent.orchestrator - INFO - 开始规划接下来 5 章...
+2026-06-15 09:57:31,403 - agent.orchestrator - INFO - 开始规划接下来 5 章...
+2026-06-15 09:57:31,405 - agent.roles.planner - INFO - 规划师开始生成章节规划...
+2026-06-15 09:57:31,405 - agent.roles.planner - INFO - 规划师开始生成章节规划...
+2026-06-15 09:57:31,405 - agent.core - INFO - 正在请求AI... (角色: planner, 任务: volume_plan)
+2026-06-15 09:57:31,405 - agent.core - INFO - 正在请求AI... (角色: planner, 任务: volume_plan)
+2026-06-15 09:57:31,536 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 09:57:46,602 - agent.core - INFO - AI响应完成 (耗时15.2s, tokens: 4294, 任务: volume_plan)
+2026-06-15 09:57:46,602 - agent.core - INFO - AI响应完成 (耗时15.2s, tokens: 4294, 任务: volume_plan)
+2026-06-15 09:57:46,602 - agent.core - DEBUG - Token消耗: 4294 (任务: volume_plan)
+2026-06-15 09:57:46,602 - agent.core - DEBUG - Token消耗: 4294 (任务: volume_plan)
+2026-06-15 09:57:46,602 - agent.roles.planner - INFO - 章节规划生成完成
+2026-06-15 09:57:46,602 - agent.roles.planner - INFO - 章节规划生成完成
+2026-06-15 09:57:46,603 - agent.orchestrator - INFO - 规划生成完毕，共 5 章
+2026-06-15 09:57:46,603 - agent.orchestrator - INFO - 规划生成完毕，共 5 章
+2026-06-15 09:58:58,634 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 09:58:58,634 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 09:58:58,634 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 09:58:58,634 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 09:58:58,634 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 09:58:58,634 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 10:10:53,353 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-15 10:10:53,353 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-15 10:11:05,362 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 10:11:05,362 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 10:11:05,362 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 10:11:05,362 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 10:11:05,362 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 10:11:05,362 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 10:13:23,145 - agent.orchestrator - INFO - 卷1核心梗概已保存
+2026-06-15 10:13:23,145 - agent.orchestrator - INFO - 卷1核心梗概已保存
+2026-06-15 10:18:17,340 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 10:18:17,340 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 10:18:17,341 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 10:18:17,341 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 10:18:17,341 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 10:18:17,341 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 10:19:55,953 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 10:19:55,953 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 10:19:55,954 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 10:19:55,954 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 10:19:55,954 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 10:19:55,954 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 10:22:57,400 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 10:22:57,400 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 10:22:57,401 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 10:22:57,401 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 10:22:57,401 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 10:22:57,401 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 10:23:19,223 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 10:23:19,223 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 10:23:19,223 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 10:23:19,223 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 10:23:19,224 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 10:23:19,224 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 13:38:55,095 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 13:38:55,095 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 13:38:55,095 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 13:38:55,095 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 13:38:55,095 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 13:38:55,095 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 14:05:28,316 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 14:05:28,316 - agent.style_manager - INFO - 风格已加载: default (G:\writer-agent\styles\default.json)
+2026-06-15 14:05:28,317 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 14:05:28,317 - agent.style_manager - INFO - 风格已从项目快照恢复: 历史小说文白相间式 (来自01)
+2026-06-15 14:05:28,317 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 14:05:28,317 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)（项目配置内嵌）
+2026-06-15 14:09:17,185 - agent.orchestrator - INFO - 卷1核心梗概已保存
+2026-06-15 14:09:17,185 - agent.orchestrator - INFO - 卷1核心梗概已保存
+2026-06-15 14:11:14,262 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-15 14:11:14,262 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-15 14:11:14,340 - agent.core - INFO - 正在请求AI... (角色: character_analyzer, 任务: extract_characters)
+2026-06-15 14:11:14,340 - agent.core - INFO - 正在请求AI... (角色: character_analyzer, 任务: extract_characters)
+2026-06-15 14:11:15,296 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 14:11:25,285 - agent.core - INFO - AI响应完成 (耗时10.9s, tokens: 4434, 任务: extract_characters)
+2026-06-15 14:11:25,285 - agent.core - INFO - AI响应完成 (耗时10.9s, tokens: 4434, 任务: extract_characters)
+2026-06-15 14:11:25,285 - agent.core - DEBUG - Token消耗: 4434 (任务: extract_characters)
+2026-06-15 14:11:25,285 - agent.core - DEBUG - Token消耗: 4434 (任务: extract_characters)
+2026-06-15 14:11:25,302 - agent.orchestrator - INFO - 角色特征已更新: 冯德才, 周公公, 小内侍, 李承乾, 赵节
+2026-06-15 14:11:25,302 - agent.orchestrator - INFO - 角色特征已更新: 冯德才, 周公公, 小内侍, 李承乾, 赵节
+2026-06-15 14:11:25,302 - agent.orchestrator - INFO - 第7章内容已更新
+2026-06-15 14:11:25,302 - agent.orchestrator - INFO - 第7章内容已更新
+2026-06-15 14:15:13,125 - agent.orchestrator - INFO - 卷1核心梗概已保存
+2026-06-15 14:15:13,125 - agent.orchestrator - INFO - 卷1核心梗概已保存
+2026-06-15 14:16:16,702 - agent.orchestrator - INFO - 卷1核心梗概已保存
+2026-06-15 14:16:16,702 - agent.orchestrator - INFO - 卷1核心梗概已保存
+2026-06-15 15:30:35,566 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-15 15:30:35,566 - agent.project_manager - DEBUG - 项目清单已保存

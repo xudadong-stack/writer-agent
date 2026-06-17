@@ -1,0 +1,12 @@
+{
+  "scene_types": {
+    "紧张": {"max_sentence_length": 12, "description": "短促句，快节奏，少修饰"},
+    "抒情": {"min_sentence_length": 20, "description": "绵长句式，多修饰，重氛围"},
+    "对话": {"max_sentence_length": 25, "description": "口语化，有停顿，潜台词丰富"},
+    "动作": {"max_sentence_length": 15, "description": "动感，紧凑，节奏明快"}
+  },
+  "rules": [
+    "紧张场景后必须插入至少一段舒缓文字",
+    "每500字内句长分布应有明显变化"
+  ]
+}

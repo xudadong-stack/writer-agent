@@ -1,0 +1,30 @@
+version: 1
+formatters:
+  default:
+    format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+handlers:
+  console:
+    class: logging.StreamHandler
+    level: INFO
+    formatter: default
+  file:
+    class: logging.handlers.TimedRotatingFileHandler
+    filename: logs/novelist.log
+    when: midnight
+    encoding: utf-8
+    level: DEBUG
+    formatter: default
+  error_file:
+    class: logging.handlers.TimedRotatingFileHandler
+    filename: logs/error.log
+    when: midnight
+    encoding: utf-8
+    level: ERROR
+    formatter: default
+loggers:
+  agent:
+    level: DEBUG
+    handlers: [console, file, error_file]
+root:
+  level: INFO
+  handlers: [console, file, error_file]

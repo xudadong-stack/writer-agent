@@ -1,0 +1,230 @@
+{
+  "categories": {
+    "写作功能": [
+      {
+        "label": "取名神器",
+        "class": "NameGenerator",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10", "20"]},
+          {"key": "gender", "label": "性别", "default": "男", "options": ["男", "女", "不限"]},
+          {"key": "genre", "label": "小说类型", "default": "仙侠", "options": ["仙侠", "玄幻", "武侠", "都市", "历史", "科幻", "奇幻", "悬疑"]},
+          {"key": "style", "label": "风格", "default": "古典", "options": ["古典", "现代", "诗意", "简洁", "华丽", "古朴"]}
+        ]
+      },
+      {
+        "label": "描写神器",
+        "class": "DescriptionGenerator",
+        "params": [
+          {"key": "scene_type", "label": "场景类型", "default": "战斗", "options": ["战斗", "风景", "情感", "动作", "对话", "心理", "环境"]},
+          {"key": "style", "label": "描写风格", "default": "写实", "options": ["写实", "诗意", "华丽", "简洁", "细腻", "宏大"]},
+          {"key": "elements", "label": "包含元素", "default": ""}
+        ]
+      }
+    ],
+    "写作灵感": [
+      {
+        "label": "常用描写",
+        "class": "CommonDescriptions",
+        "params": [
+          {"key": "category", "label": "描写类别", "default": "环境", "options": ["环境", "人物", "情感", "动作", "战斗", "景物", "气氛"]},
+          {"key": "sub_category", "label": "子类别", "default": "雨景", "options": ["雨景", "雪景", "夜景", "晨景", "春景", "秋景", "山水", "庭院"]},
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]}
+        ]
+      },
+      {
+        "label": "套路爽点",
+        "class": "PlotTropes",
+        "params": [
+          {"key": "genre", "label": "小说类型", "default": "玄幻", "options": ["玄幻", "仙侠", "武侠", "都市", "历史", "科幻", "奇幻"]},
+          {"key": "trope_type", "label": "套路类别", "default": "升级", "options": ["升级", "打脸", "奇遇", "逆袭", "装逼", "扮猪吃虎", "热血", "虐主"]},
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]}
+        ]
+      },
+      {
+        "label": "角色人设",
+        "class": "CharacterArchetypes",
+        "params": [
+          {"key": "archetype_type", "label": "角色类型", "default": "主角", "options": ["主角", "反派", "配角", "红颜", "师父", "兄弟", "路人"]},
+          {"key": "genre", "label": "小说类型", "default": "仙侠", "options": ["仙侠", "玄幻", "武侠", "都市", "历史", "科幻", "奇幻"]},
+          {"key": "count", "label": "数量", "default": "3", "options": ["1", "3", "5"]}
+        ]
+      },
+      {
+        "label": "历史人物",
+        "class": "HistoricalFigures",
+        "params": [
+          {"key": "era", "label": "朝代/时期", "default": "唐朝", "options": ["先秦", "秦汉", "三国", "魏晋", "隋唐", "宋朝", "元朝", "明朝", "清朝", "民国"]},
+          {"key": "region", "label": "地区", "default": "中国", "options": ["中国", "日本", "欧洲", "阿拉伯", "蒙古"]},
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]}
+        ]
+      },
+      {
+        "label": "朝代特点",
+        "class": "DynastyFeatures",
+        "params": [
+          {"key": "dynasty", "label": "朝代", "default": "唐朝", "options": ["夏商周", "秦汉", "三国", "魏晋南北朝", "隋朝", "唐朝", "宋朝", "元朝", "明朝", "清朝"]},
+          {"key": "aspects", "label": "方面", "default": "政治,经济,文化,军事"}
+        ]
+      }
+    ],
+    "取名工具": [
+      {
+        "label": "修真法宝",
+        "class": "CultivationArtifacts",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "grade", "label": "品级", "default": "灵器", "options": ["凡器", "灵器", "宝器", "道器", "仙器", "神器"]},
+          {"key": "style", "label": "风格", "default": "东方玄幻", "options": ["东方玄幻", "仙侠", "洪荒", "修真"]}
+        ]
+      },
+      {
+        "label": "武功秘籍",
+        "class": "MartialArtsManuals",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "style", "label": "功法类型", "default": "内功", "options": ["内功", "外功", "轻功", "剑法", "拳法", "掌法", "暗器", "阵法"]},
+          {"key": "grade", "label": "品级", "default": "绝世", "options": ["入门", "进阶", "上乘", "绝世", "神功"]}
+        ]
+      },
+      {
+        "label": "灵丹妙药",
+        "class": "MiraculousPills",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "grade", "label": "品级", "default": "天阶", "options": ["凡阶", "地阶", "天阶", "仙阶", "神阶"]},
+          {"key": "category", "label": "类别", "default": "疗伤", "options": ["疗伤", "增修为", "突破", "解毒", "炼体", "神魂", "寿元"]}
+        ]
+      },
+      {
+        "label": "门派势力",
+        "class": "SectNames",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "category", "label": "阵营", "default": "正道", "options": ["正道", "魔道", "中立", "隐世", "邪道"]},
+          {"key": "style", "label": "风格", "default": "仙侠", "options": ["仙侠", "玄幻", "武侠", "洪荒"]}
+        ]
+      },
+      {
+        "label": "东方武器",
+        "class": "EasternWeapons",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "category", "label": "武器类型", "default": "剑", "options": ["剑", "刀", "枪", "棍", "斧", "弓", "暗器", "鞭", "戟", "锤"]},
+          {"key": "style", "label": "风格", "default": "古典", "options": ["古典", "先秦", "唐宋", "明清", "玄幻"]}
+        ]
+      },
+      {
+        "label": "西方武器",
+        "class": "WesternWeapons",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "category", "label": "武器类型", "default": "剑", "options": ["剑", "长矛", "战锤", "弓箭", "匕首", "法杖", "盾牌", "双手剑"]},
+          {"key": "style", "label": "风格", "default": "中世纪", "options": ["中世纪", "骑士", "维京", "罗马", "奇幻"]}
+        ]
+      },
+      {
+        "label": "奇幻魔法",
+        "class": "FantasyMagic",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "school", "label": "魔法派系", "default": "元素", "options": ["元素", "光明", "黑暗", "时空", "死灵", "自然", "幻术", "符咒"]},
+          {"key": "level", "label": "等级", "default": "高阶", "options": ["初级", "中级", "高阶", "禁咒", "神级"]}
+        ]
+      },
+      {
+        "label": "仙禽异兽",
+        "class": "MythicalBeasts",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "grade", "label": "品级", "default": "神兽", "options": ["妖兽", "灵兽", "仙兽", "神兽", "上古凶兽"]},
+          {"key": "habitat", "label": "栖息地", "default": "昆仑", "options": ["昆仑", "东海", "南疆", "北冥", "西域", "十万大山", "无尽海"]}
+        ]
+      },
+      {
+        "label": "天材地宝",
+        "class": "NaturalTreasures",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "grade", "label": "品级", "default": "仙品", "options": ["凡品", "灵品", "宝品", "仙品", "神品"]},
+          {"key": "category", "label": "类别", "default": "灵植", "options": ["灵植", "矿石", "灵液", "异果", "龙骨", "凤羽"]}
+        ]
+      },
+      {
+        "label": "古代服饰",
+        "class": "AncientCostumes",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "dynasty", "label": "朝代", "default": "唐", "options": ["汉", "魏晋", "唐", "宋", "明", "清"]},
+          {"key": "gender", "label": "性别", "default": "女", "options": ["男", "女"]},
+          {"key": "rank", "label": "身份等级", "default": "贵族", "options": ["帝王", "贵族", "官员", "平民", "武将", "文人"]}
+        ]
+      },
+      {
+        "label": "法号尊称",
+        "class": "DharmaNames",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "category", "label": "身份", "default": "僧", "options": ["僧", "道", "儒", "隐士"]},
+          {"key": "style", "label": "宗派风格", "default": "禅宗", "options": ["禅宗", "密宗", "净土", "全真", "正一"]}
+        ]
+      },
+      {
+        "label": "国家名称",
+        "class": "CountryNames",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "style", "label": "风格", "default": "东方奇幻", "options": ["东方奇幻", "西方奇幻", "蒸汽朋克", "科幻"]},
+          {"key": "inspiration", "label": "灵感来源", "default": "先秦", "options": ["先秦", "秦汉", "唐宋", "中世纪", "古希腊", "古罗马"]}
+        ]
+      },
+      {
+        "label": "东方地名",
+        "class": "EasternPlaceNames",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "style", "label": "风格", "default": "仙侠", "options": ["仙侠", "玄幻", "武侠", "古典"]},
+          {"key": "region", "label": "地域", "default": "中原", "options": ["中原", "江南", "塞北", "西域", "南疆", "东海"]}
+        ]
+      },
+      {
+        "label": "西方地名",
+        "class": "WesternPlaceNames",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "style", "label": "风格", "default": "中世纪", "options": ["中世纪", "骑士", "维京", "罗马", "奇幻"]},
+          {"key": "terrain", "label": "地形类型", "default": "王国", "options": ["王国", "城堡", "森林", "山脉", "河流", "海岛", "沙漠"]}
+        ]
+      },
+      {
+        "label": "东方人名",
+        "class": "EasternPersonNames",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "dynasty", "label": "朝代", "default": "唐", "options": ["先秦", "汉", "魏晋", "唐", "宋", "明", "清", "现代"]},
+          {"key": "gender", "label": "性别", "default": "男", "options": ["男", "女"]},
+          {"key": "style", "label": "风格", "default": "文雅", "options": ["文雅", "豪放", "古朴", "清丽", "霸气", "中性"]}
+        ]
+      },
+      {
+        "label": "西方人名",
+        "class": "WesternPersonNames",
+        "params": [
+          {"key": "count", "label": "数量", "default": "5", "options": ["1", "3", "5", "10"]},
+          {"key": "gender", "label": "性别", "default": "男", "options": ["男", "女"]},
+          {"key": "region", "label": "地区", "default": "英格兰", "options": ["英格兰", "法兰西", "德意志", "西班牙", "意大利", "北欧", "希腊"]},
+          {"key": "era", "label": "时期", "default": "中世纪", "options": ["古代", "中世纪", "近代", "现代"]}
+        ]
+      },
+      {
+        "label": "藏头诗歌",
+        "class": "AcrosticPoem",
+        "params": [
+          {"key": "headline", "label": "藏头字", "default": "天下无双"},
+          {"key": "count", "label": "数量", "default": "1", "options": ["1", "3", "5"]},
+          {"key": "style", "label": "诗体", "default": "七言", "options": ["四言", "五言", "七言", "词"]},
+          {"key": "theme", "label": "主题", "default": ""}
+        ]
+      }
+    ]
+  }
+}

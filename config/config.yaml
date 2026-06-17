@@ -1,0 +1,12 @@
+# config/config.yaml
+llm:
+  model: deepseek-v4-flash
+  temperature: 0.7
+  max_tokens: 4096
+  timeout: 300
+  # api_key 建议通过环境变量设置，此处可留空或注释
+budget:
+  daily_limit_tokens: 100000
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

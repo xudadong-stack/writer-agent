@@ -1,0 +1,12 @@
+{
+  "base_voice": "克制冷静，略带史笔的疏离感，但在人物内心处有温度",
+  "character_voice_shifts": {
+    "default": "无特殊偏移",
+    "李白": "洒脱不羁，句法自由，善用夸张与比喻",
+    "房玄龄": "严谨持重，用词典雅"
+  },
+  "unreliable_narration": {
+    "enabled": false,
+    "marked_characters": []
+  }
+}

@@ -1,0 +1,616 @@
+2026-06-11 09:54:52,315 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 09:54:52,315 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 09:54:52,317 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 09:54:52,317 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 09:54:58,714 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 09:55:14,487 - agent.orchestrator - INFO - 第1章已删除，后续章节ID已顺移
+2026-06-11 09:55:14,487 - agent.orchestrator - INFO - 第1章已删除，后续章节ID已顺移
+2026-06-11 09:55:23,169 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 09:57:59,238 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 09:59:51,121 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 10:00:09,459 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 10:05:59,269 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 10:05:59,269 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 10:06:07,955 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 10:06:07,955 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 10:06:07,957 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 10:06:07,957 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 10:06:14,017 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 10:11:06,221 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 10:11:06,221 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 10:11:14,670 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 10:11:14,670 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 10:11:14,670 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 10:11:14,670 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 10:11:21,184 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 10:12:23,058 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 10:19:52,716 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 10:19:52,716 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 10:20:01,244 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 10:20:01,244 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 10:20:01,246 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 10:20:01,246 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 10:20:06,651 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 10:26:42,774 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 10:27:15,905 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 10:27:56,219 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 10:27:56,219 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 10:28:03,623 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 10:28:03,623 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 10:28:03,626 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 10:28:03,626 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 10:28:06,200 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 10:56:44,264 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 10:56:44,264 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 10:56:44,267 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 10:56:44,267 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 10:56:47,942 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 11:02:27,313 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 11:11:33,168 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:11:33,168 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:11:33,169 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:11:33,169 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:21:35,657 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:21:35,657 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:21:35,663 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:21:35,663 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:22:16,311 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:22:16,311 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:22:16,312 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:22:16,312 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:23:35,882 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:23:35,882 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:23:35,883 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:23:35,883 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:24:22,369 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:24:22,369 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:24:22,370 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:24:22,370 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:24:33,367 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:24:33,367 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:24:33,367 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:24:33,367 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:26:49,566 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:26:49,566 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:26:49,576 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:26:49,576 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:26:56,159 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 11:27:05,452 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:27:05,452 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 11:27:05,453 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 11:27:05,453 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 12:59:42,615 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 12:59:42,615 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 12:59:42,615 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 12:59:42,615 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:03:03,972 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:03:03,972 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:03:03,973 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:03:03,973 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:04:36,814 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:04:36,814 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:04:36,814 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:04:36,814 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:04:43,421 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 13:04:53,886 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:04:53,886 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:04:53,887 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:04:53,887 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:05:24,570 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:05:24,570 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:05:24,571 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:05:24,571 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:06:03,390 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 13:07:04,231 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 13:07:27,011 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 13:08:06,094 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 13:09:13,321 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 13:10:11,028 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 13:11:22,795 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:11:22,795 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:11:22,796 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:11:22,796 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:18:59,163 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:18:59,163 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:18:59,165 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:18:59,165 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:19:03,211 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 13:19:27,923 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:19:27,923 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:19:27,924 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:19:27,924 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:19:36,051 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 13:20:08,887 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 13:20:35,045 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 13:21:11,096 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 13:22:42,220 - app.novelist_app - ERROR - Command _cmd_read failed
+2026-06-11 13:23:26,980 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:23:26,980 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:23:26,981 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:23:26,981 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:33:25,762 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:33:25,762 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:33:25,763 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:33:25,763 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:59:02,640 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:59:02,640 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 13:59:02,642 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 13:59:02,642 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:01:28,940 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 14:01:28,940 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 14:01:28,942 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:01:28,942 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:02:59,964 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:03:20,408 - agent.core - DEBUG - Token消耗: 3784 (任务: quality_check)
+2026-06-11 14:03:20,408 - agent.core - DEBUG - Token消耗: 3784 (任务: quality_check)
+2026-06-11 14:03:38,487 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:03:54,004 - agent.core - DEBUG - Token消耗: 5694 (任务: chapter_revise)
+2026-06-11 14:03:54,004 - agent.core - DEBUG - Token消耗: 5694 (任务: chapter_revise)
+2026-06-11 14:03:54,004 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 14:03:54,004 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 14:03:54,004 - agent.orchestrator - INFO - 第1章内容已更新
+2026-06-11 14:03:54,004 - agent.orchestrator - INFO - 第1章内容已更新
+2026-06-11 14:12:09,908 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 14:12:09,908 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 14:12:09,908 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:12:09,908 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:12:21,071 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:12:40,466 - agent.core - DEBUG - Token消耗: 3542 (任务: quality_check)
+2026-06-11 14:12:40,466 - agent.core - DEBUG - Token消耗: 3542 (任务: quality_check)
+2026-06-11 14:13:53,317 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:14:09,765 - agent.core - DEBUG - Token消耗: 5470 (任务: chapter_revise)
+2026-06-11 14:14:09,765 - agent.core - DEBUG - Token消耗: 5470 (任务: chapter_revise)
+2026-06-11 14:14:09,768 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 14:14:09,768 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 14:14:09,768 - agent.orchestrator - INFO - 第1章内容已更新
+2026-06-11 14:14:09,768 - agent.orchestrator - INFO - 第1章内容已更新
+2026-06-11 14:24:17,812 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 14:24:17,812 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 14:24:17,819 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:24:17,819 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:30:46,095 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 14:30:46,095 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 14:30:56,152 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 14:30:56,152 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 14:30:56,155 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:30:56,155 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:31:07,435 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:31:26,970 - agent.core - DEBUG - Token消耗: 3749 (任务: quality_check)
+2026-06-11 14:31:26,970 - agent.core - DEBUG - Token消耗: 3749 (任务: quality_check)
+2026-06-11 14:32:07,311 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:32:25,422 - agent.core - DEBUG - Token消耗: 3580 (任务: quality_check)
+2026-06-11 14:32:25,422 - agent.core - DEBUG - Token消耗: 3580 (任务: quality_check)
+2026-06-11 14:32:39,568 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:32:55,482 - agent.core - DEBUG - Token消耗: 5577 (任务: chapter_revise)
+2026-06-11 14:32:55,482 - agent.core - DEBUG - Token消耗: 5577 (任务: chapter_revise)
+2026-06-11 14:38:57,220 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 14:38:57,220 - agent.style_manager - INFO - 风格已加载: zhenguan_changan
+2026-06-11 14:38:57,299 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:38:57,299 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:39:08,108 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:39:28,808 - agent.core - DEBUG - Token消耗: 3518 (任务: quality_check)
+2026-06-11 14:39:28,808 - agent.core - DEBUG - Token消耗: 3518 (任务: quality_check)
+2026-06-11 14:39:49,478 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:40:06,125 - agent.core - DEBUG - Token消耗: 5484 (任务: chapter_revise)
+2026-06-11 14:40:06,125 - agent.core - DEBUG - Token消耗: 5484 (任务: chapter_revise)
+2026-06-11 14:42:42,568 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 14:42:42,568 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 14:42:42,569 - agent.orchestrator - INFO - 第1章内容已更新
+2026-06-11 14:42:42,569 - agent.orchestrator - INFO - 第1章内容已更新
+2026-06-11 14:54:56,839 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 14:54:56,839 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 14:54:56,839 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:54:56,839 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:55:57,099 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 14:55:57,099 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 14:55:57,103 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:55:57,103 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 14:57:06,093 - agent.exporter - ERROR - 导出Epub需要安装 ebooklib: pip install ebooklib
+2026-06-11 14:57:06,093 - agent.exporter - ERROR - 导出Epub需要安装 ebooklib: pip install ebooklib
+2026-06-11 14:57:24,408 - agent.orchestrator - INFO - ===== 开始创作第1章：第一章 高烧 =====
+2026-06-11 14:57:24,408 - agent.orchestrator - INFO - ===== 开始创作第1章：第一章 高烧 =====
+2026-06-11 14:57:24,447 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 14:57:24,447 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 14:57:24,873 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:57:47,897 - agent.orchestrator - INFO - 开始规划接下来 5 章...
+2026-06-11 14:57:47,897 - agent.orchestrator - INFO - 开始规划接下来 5 章...
+2026-06-11 14:57:48,024 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:57:49,155 - agent.orchestrator - INFO - 开始规划接下来 5 章...
+2026-06-11 14:57:49,155 - agent.orchestrator - INFO - 开始规划接下来 5 章...
+2026-06-11 14:57:49,277 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:57:49,997 - agent.orchestrator - INFO - 开始规划接下来 5 章...
+2026-06-11 14:57:49,997 - agent.orchestrator - INFO - 开始规划接下来 5 章...
+2026-06-11 14:57:50,126 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:57:50,915 - agent.orchestrator - INFO - 开始规划接下来 5 章...
+2026-06-11 14:57:50,915 - agent.orchestrator - INFO - 开始规划接下来 5 章...
+2026-06-11 14:57:51,036 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:57:59,215 - agent.core - DEBUG - Token消耗: 2612 (任务: storyboard_generate)
+2026-06-11 14:57:59,215 - agent.core - DEBUG - Token消耗: 2612 (任务: storyboard_generate)
+2026-06-11 14:58:08,273 - agent.core - DEBUG - Token消耗: 1688 (任务: volume_plan)
+2026-06-11 14:58:08,273 - agent.core - DEBUG - Token消耗: 1688 (任务: volume_plan)
+2026-06-11 14:58:08,273 - agent.orchestrator - INFO - 规划生成完毕，共 5 章
+2026-06-11 14:58:08,273 - agent.orchestrator - INFO - 规划生成完毕，共 5 章
+2026-06-11 14:58:08,755 - agent.core - DEBUG - Token消耗: 1583 (任务: volume_plan)
+2026-06-11 14:58:08,755 - agent.core - DEBUG - Token消耗: 1583 (任务: volume_plan)
+2026-06-11 14:58:08,755 - agent.orchestrator - INFO - 规划生成完毕，共 5 章
+2026-06-11 14:58:08,755 - agent.orchestrator - INFO - 规划生成完毕，共 5 章
+2026-06-11 14:58:11,196 - agent.core - DEBUG - Token消耗: 1690 (任务: volume_plan)
+2026-06-11 14:58:11,196 - agent.core - DEBUG - Token消耗: 1690 (任务: volume_plan)
+2026-06-11 14:58:11,196 - agent.orchestrator - INFO - 规划生成完毕，共 5 章
+2026-06-11 14:58:11,196 - agent.orchestrator - INFO - 规划生成完毕，共 5 章
+2026-06-11 14:58:13,830 - agent.core - DEBUG - Token消耗: 1772 (任务: volume_plan)
+2026-06-11 14:58:13,830 - agent.core - DEBUG - Token消耗: 1772 (任务: volume_plan)
+2026-06-11 14:58:13,830 - agent.orchestrator - INFO - 规划生成完毕，共 5 章
+2026-06-11 14:58:13,830 - agent.orchestrator - INFO - 规划生成完毕，共 5 章
+2026-06-11 14:58:25,112 - agent.orchestrator - INFO - ===== 开始创作第2章：雪落无声 =====
+2026-06-11 14:58:25,112 - agent.orchestrator - INFO - ===== 开始创作第2章：雪落无声 =====
+2026-06-11 14:58:25,128 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 14:58:25,128 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 14:58:25,243 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:58:29,088 - agent.orchestrator - INFO - ===== 开始创作第3章：驼铃初响 =====
+2026-06-11 14:58:29,088 - agent.orchestrator - INFO - ===== 开始创作第3章：驼铃初响 =====
+2026-06-11 14:58:29,090 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 14:58:29,090 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 14:58:29,203 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:58:43,621 - agent.orchestrator - INFO - ===== 开始创作第4章：坊门夜话 =====
+2026-06-11 14:58:43,621 - agent.orchestrator - INFO - ===== 开始创作第4章：坊门夜话 =====
+2026-06-11 14:58:43,621 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 14:58:43,621 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 14:58:43,795 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:58:49,117 - agent.orchestrator - INFO - ===== 开始创作第5章：朱雀门夜语 =====
+2026-06-11 14:58:49,117 - agent.orchestrator - INFO - ===== 开始创作第5章：朱雀门夜语 =====
+2026-06-11 14:58:55,482 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 14:58:55,482 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 14:58:57,554 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 14:59:15,485 - agent.core - DEBUG - Token消耗: 3344 (任务: storyboard_generate)
+2026-06-11 14:59:15,485 - agent.core - DEBUG - Token消耗: 3344 (任务: storyboard_generate)
+2026-06-11 14:59:18,622 - agent.core - DEBUG - Token消耗: 2767 (任务: storyboard_generate)
+2026-06-11 14:59:18,622 - agent.core - DEBUG - Token消耗: 2767 (任务: storyboard_generate)
+2026-06-11 14:59:18,911 - agent.core - DEBUG - Token消耗: 4077 (任务: storyboard_generate)
+2026-06-11 14:59:18,911 - agent.core - DEBUG - Token消耗: 4077 (任务: storyboard_generate)
+2026-06-11 14:59:32,570 - agent.core - DEBUG - Token消耗: 2957 (任务: storyboard_generate)
+2026-06-11 14:59:32,570 - agent.core - DEBUG - Token消耗: 2957 (任务: storyboard_generate)
+2026-06-11 15:15:03,434 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 15:15:03,434 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 15:15:03,435 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 15:15:03,435 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 15:15:14,881 - agent.orchestrator - INFO - 开始规划接下来 1 章...
+2026-06-11 15:15:14,881 - agent.orchestrator - INFO - 开始规划接下来 1 章...
+2026-06-11 15:15:15,241 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:15:23,425 - agent.core - DEBUG - Token消耗: 764 (任务: volume_plan)
+2026-06-11 15:15:23,425 - agent.core - DEBUG - Token消耗: 764 (任务: volume_plan)
+2026-06-11 15:15:23,425 - agent.orchestrator - INFO - 规划生成完毕，共 1 章
+2026-06-11 15:15:23,425 - agent.orchestrator - INFO - 规划生成完毕，共 1 章
+2026-06-11 15:20:06,666 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 15:20:06,666 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 15:20:06,666 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 15:20:06,666 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 15:20:12,758 - agent.orchestrator - INFO - 开始规划接下来 1 章...
+2026-06-11 15:20:12,758 - agent.orchestrator - INFO - 开始规划接下来 1 章...
+2026-06-11 15:20:16,809 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:20:25,233 - agent.core - DEBUG - Token消耗: 725 (任务: volume_plan)
+2026-06-11 15:20:25,233 - agent.core - DEBUG - Token消耗: 725 (任务: volume_plan)
+2026-06-11 15:20:25,233 - agent.orchestrator - INFO - 规划生成完毕，共 1 章
+2026-06-11 15:20:25,233 - agent.orchestrator - INFO - 规划生成完毕，共 1 章
+2026-06-11 15:32:23,258 - agent.orchestrator - INFO - 开始规划接下来 1 章...
+2026-06-11 15:32:23,258 - agent.orchestrator - INFO - 开始规划接下来 1 章...
+2026-06-11 15:32:23,425 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:32:28,451 - agent.core - DEBUG - Token消耗: 675 (任务: volume_plan)
+2026-06-11 15:32:28,451 - agent.core - DEBUG - Token消耗: 675 (任务: volume_plan)
+2026-06-11 15:32:28,451 - agent.orchestrator - INFO - 规划生成完毕，共 1 章
+2026-06-11 15:32:28,451 - agent.orchestrator - INFO - 规划生成完毕，共 1 章
+2026-06-11 15:37:47,520 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 15:37:47,520 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 15:41:20,276 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 15:41:20,276 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 15:41:20,277 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 15:41:20,277 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 15:41:39,797 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:41:44,407 - agent.core - DEBUG - Token消耗: 387 (任务: name_generator)
+2026-06-11 15:41:44,407 - agent.core - DEBUG - Token消耗: 387 (任务: name_generator)
+2026-06-11 15:41:44,573 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:41:49,760 - agent.core - DEBUG - Token消耗: 393 (任务: name_generator)
+2026-06-11 15:41:49,760 - agent.core - DEBUG - Token消耗: 393 (任务: name_generator)
+2026-06-11 15:42:22,495 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:42:26,230 - agent.core - DEBUG - Token消耗: 298 (任务: description_generator)
+2026-06-11 15:42:26,230 - agent.core - DEBUG - Token消耗: 298 (任务: description_generator)
+2026-06-11 15:42:52,663 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:42:56,166 - agent.core - DEBUG - Token消耗: 376 (任务: common_descriptions)
+2026-06-11 15:42:56,166 - agent.core - DEBUG - Token消耗: 376 (任务: common_descriptions)
+2026-06-11 15:43:17,943 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:43:29,024 - agent.core - DEBUG - Token消耗: 777 (任务: character_archetypes)
+2026-06-11 15:43:29,024 - agent.core - DEBUG - Token消耗: 777 (任务: character_archetypes)
+2026-06-11 15:44:37,911 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:44:47,617 - agent.core - DEBUG - Token消耗: 623 (任务: dynasty_features)
+2026-06-11 15:44:47,617 - agent.core - DEBUG - Token消耗: 623 (任务: dynasty_features)
+2026-06-11 15:50:01,072 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 15:50:01,072 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 15:50:09,463 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 15:50:09,463 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 15:50:09,463 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 15:50:09,463 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 15:51:15,944 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:51:16,586 - agent.core - DEBUG - Token消耗: 1055 (任务: generate_chapter_title)
+2026-06-11 15:51:16,586 - agent.core - DEBUG - Token消耗: 1055 (任务: generate_chapter_title)
+2026-06-11 15:51:16,833 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:52:14,837 - agent.core - DEBUG - Token消耗: 60688 (任务: quality_check)
+2026-06-11 15:52:14,837 - agent.core - DEBUG - Token消耗: 60688 (任务: quality_check)
+2026-06-11 15:52:38,256 - agent.core - WARNING - 当日预算已达上限，暂停LLM调用
+2026-06-11 15:52:38,256 - agent.core - WARNING - 当日预算已达上限，暂停LLM调用
+2026-06-11 15:52:38,285 - app.novelist_app - ERROR - 章节导入保存失败
+2026-06-11 15:54:28,282 - agent.memory - INFO - Token 使用记录已清除
+2026-06-11 15:54:28,282 - agent.memory - INFO - Token 使用记录已清除
+2026-06-11 15:54:41,797 - agent.core - WARNING - 当日预算已达上限，暂停LLM调用
+2026-06-11 15:54:41,797 - agent.core - WARNING - 当日预算已达上限，暂停LLM调用
+2026-06-11 15:54:41,818 - app.novelist_app - ERROR - 章节导入质检失败
+2026-06-11 15:56:02,861 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 15:56:02,861 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 15:56:10,031 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 15:56:10,031 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 15:56:10,031 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 15:56:10,031 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 15:56:21,242 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:56:21,997 - agent.core - DEBUG - Token消耗: 1055 (任务: generate_chapter_title)
+2026-06-11 15:56:21,997 - agent.core - DEBUG - Token消耗: 1055 (任务: generate_chapter_title)
+2026-06-11 15:56:22,306 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:56:48,975 - agent.core - DEBUG - Token消耗: 58212 (任务: quality_check)
+2026-06-11 15:56:48,975 - agent.core - DEBUG - Token消耗: 58212 (任务: quality_check)
+2026-06-11 15:57:41,899 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:58:16,205 - agent.core - DEBUG - Token消耗: 62387 (任务: chapter_revise)
+2026-06-11 15:58:16,205 - agent.core - DEBUG - Token消耗: 62387 (任务: chapter_revise)
+2026-06-11 15:58:16,322 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 15:58:20,122 - agent.core - DEBUG - Token消耗: 2384 (任务: chapter_summary)
+2026-06-11 15:58:20,122 - agent.core - DEBUG - Token消耗: 2384 (任务: chapter_summary)
+2026-06-11 15:58:20,122 - agent.memory - INFO - 梗概已保存: 第2章
+2026-06-11 15:58:20,122 - agent.memory - INFO - 梗概已保存: 第2章
+2026-06-11 15:58:20,122 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 15:58:20,122 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 15:59:52,255 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 15:59:52,255 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 15:59:52,256 - agent.orchestrator - INFO - 第2章内容已更新
+2026-06-11 15:59:52,256 - agent.orchestrator - INFO - 第2章内容已更新
+2026-06-11 16:01:02,134 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 16:01:18,958 - agent.core - DEBUG - Token消耗: 3698 (任务: quality_check)
+2026-06-11 16:01:18,958 - agent.core - DEBUG - Token消耗: 3698 (任务: quality_check)
+2026-06-11 16:02:10,651 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 16:02:40,861 - agent.core - DEBUG - Token消耗: 4660 (任务: quality_check)
+2026-06-11 16:02:40,861 - agent.core - DEBUG - Token消耗: 4660 (任务: quality_check)
+2026-06-11 16:11:30,372 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 16:11:30,372 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 16:11:37,525 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 16:11:37,525 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 16:11:37,525 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 16:11:37,525 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 16:11:48,337 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 16:11:59,498 - agent.core - DEBUG - Token消耗: 3338 (任务: quality_check)
+2026-06-11 16:11:59,498 - agent.core - DEBUG - Token消耗: 3338 (任务: quality_check)
+2026-06-11 16:13:19,890 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 16:13:34,859 - agent.core - DEBUG - Token消耗: 5216 (任务: chapter_revise)
+2026-06-11 16:13:34,859 - agent.core - DEBUG - Token消耗: 5216 (任务: chapter_revise)
+2026-06-11 16:13:44,429 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 16:13:44,429 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 16:13:44,434 - agent.orchestrator - INFO - 第2章内容已更新
+2026-06-11 16:13:44,434 - agent.orchestrator - INFO - 第2章内容已更新
+2026-06-11 16:28:50,296 - agent.orchestrator - INFO - ===== 开始创作第3章：3 =====
+2026-06-11 16:28:50,296 - agent.orchestrator - INFO - ===== 开始创作第3章：3 =====
+2026-06-11 16:28:50,298 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 16:28:50,298 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 16:28:50,643 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 16:29:15,400 - agent.core - DEBUG - Token消耗: 1991 (任务: storyboard_generate)
+2026-06-11 16:29:15,400 - agent.core - DEBUG - Token消耗: 1991 (任务: storyboard_generate)
+2026-06-11 16:37:05,416 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 16:37:05,416 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 16:37:12,984 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 16:37:12,984 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 16:37:12,984 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 16:37:12,984 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 16:37:46,425 - agent.orchestrator - INFO - ===== 开始创作第3章：3 =====
+2026-06-11 16:37:46,425 - agent.orchestrator - INFO - ===== 开始创作第3章：3 =====
+2026-06-11 16:37:46,438 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 16:37:46,438 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 16:37:46,438 - agent.roles.storyboard - INFO - 分镜师开始工作...
+2026-06-11 16:37:46,438 - agent.roles.storyboard - INFO - 分镜师开始工作...
+2026-06-11 16:37:46,446 - agent.core - INFO - 正在请求AI... (角色: storyboard, 任务: storyboard_generate)
+2026-06-11 16:37:46,446 - agent.core - INFO - 正在请求AI... (角色: storyboard, 任务: storyboard_generate)
+2026-06-11 16:37:47,037 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 16:38:19,729 - agent.core - INFO - AI响应完成 (耗时33.3s, tokens: 4530, 任务: storyboard_generate)
+2026-06-11 16:38:19,729 - agent.core - INFO - AI响应完成 (耗时33.3s, tokens: 4530, 任务: storyboard_generate)
+2026-06-11 16:38:19,729 - agent.core - DEBUG - Token消耗: 4530 (任务: storyboard_generate)
+2026-06-11 16:38:19,729 - agent.core - DEBUG - Token消耗: 4530 (任务: storyboard_generate)
+2026-06-11 16:38:19,733 - agent.roles.storyboard - INFO - 分镜脚本生成完成
+2026-06-11 16:38:19,733 - agent.roles.storyboard - INFO - 分镜脚本生成完成
+2026-06-11 16:45:00,538 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 16:45:00,538 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 16:45:07,447 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 16:45:07,447 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 16:45:07,574 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 16:45:07,574 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 16:45:30,413 - agent.orchestrator - INFO - ===== 开始创作第3章：甘露殿 =====
+2026-06-11 16:45:30,413 - agent.orchestrator - INFO - ===== 开始创作第3章：甘露殿 =====
+2026-06-11 16:45:30,413 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 16:45:30,413 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 16:45:30,413 - agent.roles.storyboard - INFO - 分镜师开始工作...
+2026-06-11 16:45:30,413 - agent.roles.storyboard - INFO - 分镜师开始工作...
+2026-06-11 16:45:30,428 - agent.core - INFO - 正在请求AI... (角色: storyboard, 任务: storyboard_generate)
+2026-06-11 16:45:30,428 - agent.core - INFO - 正在请求AI... (角色: storyboard, 任务: storyboard_generate)
+2026-06-11 16:45:30,824 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 16:46:16,179 - agent.core - INFO - AI响应完成 (耗时45.8s, tokens: 5746, 任务: storyboard_generate)
+2026-06-11 16:46:16,179 - agent.core - INFO - AI响应完成 (耗时45.8s, tokens: 5746, 任务: storyboard_generate)
+2026-06-11 16:46:16,195 - agent.core - DEBUG - Token消耗: 5746 (任务: storyboard_generate)
+2026-06-11 16:46:16,195 - agent.core - DEBUG - Token消耗: 5746 (任务: storyboard_generate)
+2026-06-11 16:46:16,195 - agent.roles.storyboard - INFO - 分镜脚本生成完成
+2026-06-11 16:46:16,195 - agent.roles.storyboard - INFO - 分镜脚本生成完成
+2026-06-11 16:46:16,195 - agent.orchestrator - INFO - 正在显示分镜脚本...
+2026-06-11 16:46:16,195 - agent.orchestrator - INFO - 正在显示分镜脚本...
+2026-06-11 16:46:16,195 - agent.orchestrator - INFO - 请查看分镜操作并在对话框中选择操作
+2026-06-11 16:46:16,195 - agent.orchestrator - INFO - 请查看分镜操作并在对话框中选择操作
+2026-06-11 16:50:17,752 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 16:50:17,752 - agent.project_manager - DEBUG - 项目清单已保存
+2026-06-11 16:50:23,632 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 16:50:23,632 - agent.style_manager - INFO - 风格已加载: default
+2026-06-11 16:50:23,633 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 16:50:23,633 - agent.project_manager - INFO - 风格已从项目快照恢复：历史小说文白相间式 (来自01)
+2026-06-11 16:50:46,887 - agent.orchestrator - INFO - ===== 开始创作第3章：甘露殿 =====
+2026-06-11 16:50:46,887 - agent.orchestrator - INFO - ===== 开始创作第3章：甘露殿 =====
+2026-06-11 16:50:46,896 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 16:50:46,896 - agent.orchestrator - INFO - 生成分镜脚本...
+2026-06-11 16:50:46,897 - agent.roles.storyboard - INFO - 分镜师开始工作...
+2026-06-11 16:50:46,897 - agent.roles.storyboard - INFO - 分镜师开始工作...
+2026-06-11 16:50:46,910 - agent.core - INFO - 正在请求AI... (角色: storyboard, 任务: storyboard_generate)
+2026-06-11 16:50:46,910 - agent.core - INFO - 正在请求AI... (角色: storyboard, 任务: storyboard_generate)
+2026-06-11 16:50:47,419 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 16:51:14,597 - agent.core - INFO - AI响应完成 (耗时27.7s, tokens: 4035, 任务: storyboard_generate)
+2026-06-11 16:51:14,597 - agent.core - INFO - AI响应完成 (耗时27.7s, tokens: 4035, 任务: storyboard_generate)
+2026-06-11 16:51:14,597 - agent.core - DEBUG - Token消耗: 4035 (任务: storyboard_generate)
+2026-06-11 16:51:14,597 - agent.core - DEBUG - Token消耗: 4035 (任务: storyboard_generate)
+2026-06-11 16:51:14,597 - agent.roles.storyboard - INFO - 分镜脚本生成完成
+2026-06-11 16:51:14,597 - agent.roles.storyboard - INFO - 分镜脚本生成完成
+2026-06-11 16:51:14,597 - agent.orchestrator - INFO - 正在显示分镜脚本...
+2026-06-11 16:51:14,597 - agent.orchestrator - INFO - 正在显示分镜脚本...
+2026-06-11 16:51:14,597 - agent.orchestrator - INFO - 请查看分镜操作并在对话框中选择操作
+2026-06-11 16:51:14,597 - agent.orchestrator - INFO - 请查看分镜操作并在对话框中选择操作
+2026-06-11 16:51:55,209 - agent.orchestrator - INFO - 用户选择默认: 确认并继续
+2026-06-11 16:51:55,209 - agent.orchestrator - INFO - 用户选择默认: 确认并继续
+2026-06-11 16:51:55,209 - agent.orchestrator - INFO - 撰写正文中...
+2026-06-11 16:51:55,209 - agent.orchestrator - INFO - 撰写正文中...
+2026-06-11 16:51:55,225 - agent.roles.writer - INFO - 执笔者开始撰写正文...
+2026-06-11 16:51:55,225 - agent.roles.writer - INFO - 执笔者开始撰写正文...
+2026-06-11 16:51:55,230 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_write)
+2026-06-11 16:51:55,230 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_write)
+2026-06-11 16:51:55,347 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 16:52:26,080 - agent.core - INFO - AI响应完成 (耗时30.8s, tokens: 5252, 任务: chapter_write)
+2026-06-11 16:52:26,080 - agent.core - INFO - AI响应完成 (耗时30.8s, tokens: 5252, 任务: chapter_write)
+2026-06-11 16:52:26,081 - agent.core - DEBUG - Token消耗: 5252 (任务: chapter_write)
+2026-06-11 16:52:26,081 - agent.core - DEBUG - Token消耗: 5252 (任务: chapter_write)
+2026-06-11 16:52:26,081 - agent.roles.writer - INFO - 正文撰写完成
+2026-06-11 16:52:26,081 - agent.roles.writer - INFO - 正文撰写完成
+2026-06-11 16:52:26,088 - agent.orchestrator - INFO - 正在显示初稿...
+2026-06-11 16:52:26,088 - agent.orchestrator - INFO - 正在显示初稿...
+2026-06-11 16:52:26,094 - agent.orchestrator - INFO - 请查看初稿操作并在对话框中选择操作
+2026-06-11 16:52:26,094 - agent.orchestrator - INFO - 请查看初稿操作并在对话框中选择操作
+2026-06-11 16:53:40,714 - agent.orchestrator - INFO - 用户选择: 继续质检
+2026-06-11 16:53:40,714 - agent.orchestrator - INFO - 用户选择: 继续质检
+2026-06-11 16:53:40,715 - agent.orchestrator - INFO - 质量检查中...
+2026-06-11 16:53:40,715 - agent.orchestrator - INFO - 质量检查中...
+2026-06-11 16:53:40,716 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-11 16:53:40,716 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-11 16:53:40,721 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-11 16:53:40,721 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-11 16:53:40,926 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 16:53:55,415 - agent.core - INFO - AI响应完成 (耗时14.7s, tokens: 3746, 任务: quality_check)
+2026-06-11 16:53:55,415 - agent.core - INFO - AI响应完成 (耗时14.7s, tokens: 3746, 任务: quality_check)
+2026-06-11 16:53:55,415 - agent.core - DEBUG - Token消耗: 3746 (任务: quality_check)
+2026-06-11 16:53:55,415 - agent.core - DEBUG - Token消耗: 3746 (任务: quality_check)
+2026-06-11 16:53:55,415 - agent.roles.inspector - INFO - 质检完成
+2026-06-11 16:53:55,415 - agent.roles.inspector - INFO - 质检完成
+2026-06-11 16:53:55,421 - agent.orchestrator - INFO - 正在显示质检报告...
+2026-06-11 16:53:55,421 - agent.orchestrator - INFO - 正在显示质检报告...
+2026-06-11 16:53:55,423 - agent.orchestrator - INFO - 请查看质检未通过（第1次修改）并在对话框中选择操作
+2026-06-11 16:53:55,423 - agent.orchestrator - INFO - 请查看质检未通过（第1次修改）并在对话框中选择操作
+2026-06-11 16:54:26,819 - agent.orchestrator - INFO - 用户选择: 自动修改（整章）
+2026-06-11 16:54:26,819 - agent.orchestrator - INFO - 用户选择: 自动修改（整章）
+2026-06-11 16:54:26,820 - agent.roles.writer - INFO - 执笔者开始修改正文...
+2026-06-11 16:54:26,820 - agent.roles.writer - INFO - 执笔者开始修改正文...
+2026-06-11 16:54:26,823 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_revise)
+2026-06-11 16:54:26,823 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_revise)
+2026-06-11 16:54:27,049 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 16:54:41,381 - agent.core - INFO - AI响应完成 (耗时14.6s, tokens: 5940, 任务: chapter_revise)
+2026-06-11 16:54:41,381 - agent.core - INFO - AI响应完成 (耗时14.6s, tokens: 5940, 任务: chapter_revise)
+2026-06-11 16:54:41,384 - agent.core - DEBUG - Token消耗: 5940 (任务: chapter_revise)
+2026-06-11 16:54:41,384 - agent.core - DEBUG - Token消耗: 5940 (任务: chapter_revise)
+2026-06-11 16:54:41,384 - agent.roles.writer - INFO - 正文修改完成
+2026-06-11 16:54:41,384 - agent.roles.writer - INFO - 正文修改完成
+2026-06-11 16:54:41,388 - agent.orchestrator - INFO - 质量检查中...
+2026-06-11 16:54:41,388 - agent.orchestrator - INFO - 质量检查中...
+2026-06-11 16:54:41,390 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-11 16:54:41,390 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-11 16:54:41,396 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-11 16:54:41,396 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-11 16:54:41,485 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 16:54:54,999 - agent.core - INFO - AI响应完成 (耗时13.6s, tokens: 3692, 任务: quality_check)
+2026-06-11 16:54:54,999 - agent.core - INFO - AI响应完成 (耗时13.6s, tokens: 3692, 任务: quality_check)
+2026-06-11 16:54:55,000 - agent.core - DEBUG - Token消耗: 3692 (任务: quality_check)
+2026-06-11 16:54:55,000 - agent.core - DEBUG - Token消耗: 3692 (任务: quality_check)
+2026-06-11 16:54:55,000 - agent.roles.inspector - INFO - 质检完成
+2026-06-11 16:54:55,000 - agent.roles.inspector - INFO - 质检完成
+2026-06-11 16:54:55,007 - agent.orchestrator - INFO - 正在显示质检报告...
+2026-06-11 16:54:55,007 - agent.orchestrator - INFO - 正在显示质检报告...
+2026-06-11 16:54:55,011 - agent.orchestrator - INFO - 请查看质检未通过（第2次修改）并在对话框中选择操作
+2026-06-11 16:54:55,011 - agent.orchestrator - INFO - 请查看质检未通过（第2次修改）并在对话框中选择操作
+2026-06-11 17:05:50,477 - agent.orchestrator - INFO - 用户选择: 自动修改（整章）
+2026-06-11 17:05:50,477 - agent.orchestrator - INFO - 用户选择: 自动修改（整章）
+2026-06-11 17:05:50,478 - agent.roles.writer - INFO - 执笔者开始修改正文...
+2026-06-11 17:05:50,478 - agent.roles.writer - INFO - 执笔者开始修改正文...
+2026-06-11 17:05:50,484 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_revise)
+2026-06-11 17:05:50,484 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_revise)
+2026-06-11 17:05:51,503 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 17:06:05,158 - agent.core - INFO - AI响应完成 (耗时14.7s, tokens: 5826, 任务: chapter_revise)
+2026-06-11 17:06:05,158 - agent.core - INFO - AI响应完成 (耗时14.7s, tokens: 5826, 任务: chapter_revise)
+2026-06-11 17:06:05,158 - agent.core - DEBUG - Token消耗: 5826 (任务: chapter_revise)
+2026-06-11 17:06:05,158 - agent.core - DEBUG - Token消耗: 5826 (任务: chapter_revise)
+2026-06-11 17:06:05,159 - agent.roles.writer - INFO - 正文修改完成
+2026-06-11 17:06:05,159 - agent.roles.writer - INFO - 正文修改完成
+2026-06-11 17:06:05,163 - agent.orchestrator - INFO - 质量检查中...
+2026-06-11 17:06:05,163 - agent.orchestrator - INFO - 质量检查中...
+2026-06-11 17:06:05,166 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-11 17:06:05,166 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-11 17:06:05,168 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-11 17:06:05,168 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-11 17:06:05,264 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 17:06:15,465 - agent.core - INFO - AI响应完成 (耗时10.3s, tokens: 3272, 任务: quality_check)
+2026-06-11 17:06:15,465 - agent.core - INFO - AI响应完成 (耗时10.3s, tokens: 3272, 任务: quality_check)
+2026-06-11 17:06:15,468 - agent.core - DEBUG - Token消耗: 3272 (任务: quality_check)
+2026-06-11 17:06:15,468 - agent.core - DEBUG - Token消耗: 3272 (任务: quality_check)
+2026-06-11 17:06:15,468 - agent.roles.inspector - INFO - 质检完成
+2026-06-11 17:06:15,468 - agent.roles.inspector - INFO - 质检完成
+2026-06-11 17:06:15,471 - agent.orchestrator - INFO - 正在显示质检报告...
+2026-06-11 17:06:15,471 - agent.orchestrator - INFO - 正在显示质检报告...
+2026-06-11 17:06:15,476 - agent.orchestrator - INFO - 质检通过
+2026-06-11 17:06:15,476 - agent.orchestrator - INFO - 质检通过
+2026-06-11 17:06:15,480 - agent.roles.summarizer - INFO - 编辑开始生成章节梗概...
+2026-06-11 17:06:15,480 - agent.roles.summarizer - INFO - 编辑开始生成章节梗概...
+2026-06-11 17:06:15,483 - agent.core - INFO - 正在请求AI... (角色: summarizer, 任务: chapter_summary)
+2026-06-11 17:06:15,483 - agent.core - INFO - 正在请求AI... (角色: summarizer, 任务: chapter_summary)
+2026-06-11 17:06:15,604 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 17:06:19,056 - agent.core - INFO - AI响应完成 (耗时3.6s, tokens: 2310, 任务: chapter_summary)
+2026-06-11 17:06:19,056 - agent.core - INFO - AI响应完成 (耗时3.6s, tokens: 2310, 任务: chapter_summary)
+2026-06-11 17:06:19,058 - agent.core - DEBUG - Token消耗: 2310 (任务: chapter_summary)
+2026-06-11 17:06:19,058 - agent.core - DEBUG - Token消耗: 2310 (任务: chapter_summary)
+2026-06-11 17:06:19,058 - agent.roles.summarizer - INFO - 章节梗概生成完成
+2026-06-11 17:06:19,058 - agent.roles.summarizer - INFO - 章节梗概生成完成
+2026-06-11 17:06:19,061 - agent.memory - INFO - 梗概已保存: 第3章
+2026-06-11 17:06:19,061 - agent.memory - INFO - 梗概已保存: 第3章
+2026-06-11 17:06:19,067 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 17:06:19,067 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 17:06:19,068 - agent.orchestrator - INFO - 第3章已保存
+2026-06-11 17:06:19,068 - agent.orchestrator - INFO - 第3章已保存
+2026-06-11 17:25:58,157 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 17:25:58,157 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 17:25:58,157 - agent.orchestrator - INFO - 第3章内容已更新
+2026-06-11 17:25:58,157 - agent.orchestrator - INFO - 第3章内容已更新
+2026-06-11 17:26:14,668 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-11 17:26:14,668 - agent.roles.inspector - INFO - 质检官开始检查...
+2026-06-11 17:26:14,689 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-11 17:26:14,689 - agent.core - INFO - 正在请求AI... (角色: inspector, 任务: quality_check)
+2026-06-11 17:26:14,906 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 17:26:25,612 - agent.core - INFO - AI响应完成 (耗时10.9s, tokens: 2811, 任务: quality_check)
+2026-06-11 17:26:25,612 - agent.core - INFO - AI响应完成 (耗时10.9s, tokens: 2811, 任务: quality_check)
+2026-06-11 17:26:25,614 - agent.core - DEBUG - Token消耗: 2811 (任务: quality_check)
+2026-06-11 17:26:25,614 - agent.core - DEBUG - Token消耗: 2811 (任务: quality_check)
+2026-06-11 17:26:25,614 - agent.roles.inspector - INFO - 质检完成
+2026-06-11 17:26:25,614 - agent.roles.inspector - INFO - 质检完成
+2026-06-11 17:29:24,460 - agent.roles.writer - INFO - 执笔者开始修改正文...
+2026-06-11 17:29:24,460 - agent.roles.writer - INFO - 执笔者开始修改正文...
+2026-06-11 17:29:24,463 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_revise)
+2026-06-11 17:29:24,463 - agent.core - INFO - 正在请求AI... (角色: writer, 任务: chapter_revise)
+2026-06-11 17:29:24,621 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-06-11 17:29:33,678 - agent.core - INFO - AI响应完成 (耗时9.2s, tokens: 4041, 任务: chapter_revise)
+2026-06-11 17:29:33,678 - agent.core - INFO - AI响应完成 (耗时9.2s, tokens: 4041, 任务: chapter_revise)
+2026-06-11 17:29:33,684 - agent.core - DEBUG - Token消耗: 4041 (任务: chapter_revise)
+2026-06-11 17:29:33,684 - agent.core - DEBUG - Token消耗: 4041 (任务: chapter_revise)
+2026-06-11 17:29:33,684 - agent.roles.writer - INFO - 正文修改完成
+2026-06-11 17:29:33,684 - agent.roles.writer - INFO - 正文修改完成
+2026-06-11 17:29:47,190 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 17:29:47,190 - agent.orchestrator - INFO - 卷文件已保存: projects\大唐储君\volumes\volume_01.json
+2026-06-11 17:29:47,192 - agent.orchestrator - INFO - 第3章内容已更新
+2026-06-11 17:29:47,192 - agent.orchestrator - INFO - 第3章内容已更新
